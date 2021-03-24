@@ -1,0 +1,2 @@
+開発環境ではDockerとdocker-composeを使います。
+本番環境ではamazon ECSを使う予定です。
